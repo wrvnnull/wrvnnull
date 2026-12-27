@@ -39,3 +39,9 @@
 - ❤️ Sponsor my open-source work: [github.com/sponsors/wrvnnull](https://github.com/sponsors/wrvnnull)
 
 > Ship small, verify with tests, and help the next contributor. — Halo dari Indonesia! 🇮🇩
+
+
+## 🌟 Recent highlights (Dec 2026)
+- ✅ **REGRAVA (ECWoC27) — 11 merged PRs** in Myparadox-creator/REGRAVA, plus [PR #70](https://github.com/Myparadox-creator/REGRAVA/pull/70) (GitHub pagination + token fallback, CI green) awaiting maintainer review.
+- 🌐 **Twenty CRM Indonesian localization (Crowdin)** — reviewed/approved 1,443+ EN→ID strings, QA fixes for placeholders/terminology.
+- 🗣️ **Freelance translator profiles** — registered/onboarded at Translated.com (EN→ID), Gengo, and Clickworker; building paid localization work honestly, no inflated claims.
