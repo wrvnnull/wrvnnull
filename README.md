@@ -45,3 +45,10 @@
 - ✅ **REGRAVA (ECWoC27) — 11 merged PRs** in Myparadox-creator/REGRAVA, plus [PR #70](https://github.com/Myparadox-creator/REGRAVA/pull/70) (GitHub pagination + token fallback, CI green) awaiting maintainer review.
 - 🌐 **Twenty CRM Indonesian localization (Crowdin)** — reviewed/approved 1,443+ EN→ID strings, QA fixes for placeholders/terminology.
 - 🗣️ **Freelance translator profiles** — registered/onboarded at Translated.com (EN→ID), Gengo, and Clickworker; building paid localization work honestly, no inflated claims.
+
+- 🧠 **VisionPsy** — registered, prototype **PengumumanKu** in progress.
+- 🐾 **Kaggle PetFinder** — registered participant, modeling in progress.
+- 💡 **HackerEarth ContextCon** — prototype **JanjiKu** in progress.
+- 🌐 **Taikai Elysium** — registered participant.
+- 📈 **Bytex community strategy** — [Cloud Shelf Pullback PR #5869](https://github.com/BYTEX-TRADE/bytex/pull/5869), backtest +3.10% (under review, not a payout claim).
+- 🇮🇩 **Crowdin Twenty localization** — twenty-front and twenty-emails at 100% Indonesian, twenty-server in progress.
