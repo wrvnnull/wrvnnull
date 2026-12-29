@@ -7,6 +7,8 @@ Laravel and Vue for products. Python for prototypes and automation. Bahasa Indon
 ## Proof, not promises
 
 - **REGRAVA (ECWoC): 11 pull requests merged** covering a CORS security fix, CI migration, SARIF 2.1.0 report output, Markdown and JSON report export, clickable AI citations, templates, and docs. One more, [PR #70](https://github.com/Myparadox-creator/REGRAVA/pull/70), is awaiting maintainer review with CI green.
+- **Stoobly Agent: [PR #1092](https://github.com/Stoobly/stoobly-agent/pull/1092) merged**, adding OpenAPI ref error branch tests. No payout is claimed for this merge.
+- **Kaggle Gaming challenge:** latest verified score 0.007. Participation only, no winner claim.
 - **Twenty CRM Indonesian localization on Crowdin:** twenty-front and twenty-emails at 100 percent approved, twenty-server in progress. Every string read one by one before approval, placeholders preserved.
 - **Three public prototypes shipped in Dec 2026**, each with tests, an MIT license, synthetic data only, and an honest status section.
 
